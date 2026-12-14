@@ -9,6 +9,7 @@ A hands-on Terraform engineering repository for learning, building, testing, sec
 - [Topic notes (basics to advanced)](./notes/README.md) — quick reference notes.
 - [Small practicals (no cloud)](./practicals/README.md) — runnable local examples (variables, for_each, conditionals, modules).
 - [Real-world scenarios & troubleshooting playbook](./docs/REAL_WORLD_SCENARIOS.md) — production incidents + safe fixes.
+- [Terraform risk playbook (simple → heavy + interview frames)](./docs/RISK_PLAYBOOK.md) — tiered tasks, plan-symbol safety, guards, rapid-fire Q&A and scenario drills.
 - [Real-time interview scenarios (live examples)](./docs/REAL_TIME_INTERVIEW_SCENARIOS.md) — rename-without-losing-resource, state lock/drift/import, CI failures, risky plan, etc.
 - [Interview questions with perfect answers](./docs/INTERVIEW_QUESTIONS_PERFECT_ANSWERS.md) — 50 Q&A (basics to advanced).
 - [Progress dashboard](./PROGRESS.md) — generated from [`progress.json`](./progress.json); update via [`scripts/track_progress.ps1`](./scripts/track_progress.ps1).
@@ -37,15 +38,13 @@ Recommended order: cloud-free Terraform basics → AWS labs/projects → Azure s
 ## Cloud-free fundamentals
 
 ```bash
-cd labs/foundations
+cd labs/00-local-basics
 terraform init -backend=false
 terraform fmt -check -recursive
 terraform validate
 terraform plan
 terraform test
 ```
-
-The original starter lab remains at `labs/00-local-basics` for comparison.
 
 ## AWS hands-on labs and projects
 

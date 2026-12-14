@@ -10,7 +10,7 @@ Learn Terraform from basics to advanced by doing small daily practice, building 
 2. Pick today's lesson from `days/README.md` (canonical 60-day path).
 3. Read the concept notes: lesson file + `notes/README.md` topic notes.
 4. Do a small practical from `practicals/` (5-20 min, no cloud needed).
-5. Do the lesson lab (cloud-free first: `labs/foundations` / `labs/00-local-basics`; then AWS/Azure/GCP labs).
+5. Do the lesson lab (cloud-free first: `labs/00-local-basics`; then AWS/Azure/GCP labs).
 6. Practice 1 real-world scenario from `docs/REAL_WORLD_SCENARIOS.md`.
 7. Answer 5 interview questions from `docs/INTERVIEW_QUESTIONS_PERFECT_ANSWERS.md` (say answers aloud).
 8. Update progress:
@@ -24,7 +24,7 @@ Learn Terraform from basics to advanced by doing small daily practice, building 
 ## Learning path (basics -> advanced)
 | Stage | What to learn | Do this in repo |
 |---|---|---|
-| 0. Setup & safety | CLI, fmt/validate/plan/apply, .gitignore, no secrets | `labs/foundations`, `DAILY_PRACTICE_LEVELS.md` |
+| 0. Setup & safety | CLI, fmt/validate/plan/apply, .gitignore, no secrets | `labs/00-local-basics`, `DAILY_PRACTICE_LEVELS.md` |
 | 1. HCL basics | resources, variables, outputs, locals, types, expressions | `days/day-01..15`, `practicals/01-03` |
 | 2. State & lifecycle | state, remote backend, locking, drift, import, moved, refresh | `days/day-16..24`, `docs/REAL_WORLD_SCENARIOS.md` (state/drift) |
 | 3. Modules & environments | module design, versioning, workspaces vs dirs, composition | `days/day-20..24,49,54,55`, `modules/` |
@@ -53,6 +53,7 @@ Plan symbols: `+` create, `-` destroy, `~` update in-place, `-/+` replace (destr
 - `modules/` — reusable module examples.
 - `docs/REAL_WORLD_SCENARIOS.md` — production scenarios + troubleshooting playbook.
 - `docs/INTERVIEW_QUESTIONS_PERFECT_ANSWERS.md` — basics-to-advanced Q&A (perfect answers).
+- `docs/RISK_PLAYBOOK.md` — simple-to-heavy risk playbook: tiered tasks, guards, plan-symbol safety, and interview answer frames.
 - `docs/REAL_TIME_INTERVIEW_SCENARIOS.md` — many live real-time scenarios (rename without losing resource, state lock, drift, import, CI, prod DB replace, etc.).
 - `docs/DAILY_TRACKER.md` — daily log/tracking template.
 - `docs/STUDY_MATERIALS.md` — curated official materials/links.

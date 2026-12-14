@@ -246,7 +246,7 @@ terraform {
 
 ### 38) What is `terraform test`?
 **Answer:** Native Terraform test framework (`.tftest.hcl`) to assert module behavior with plan/apply runs.  
-**Example:** `labs/foundations/main.tftest.hcl` in this repo.  
+**Example:** `labs/00-local-basics/main.tftest.hcl` in this repo.  
 **Command:** `terraform test`.
 
 ### 39) How to manage provider upgrades?

@@ -6,7 +6,7 @@ Use these as quick reference notes. Each topic points to the day lesson and a ha
 - **What:** Declarative IaC tool. You declare desired state in HCL; Terraform computes a plan and makes real infra match.
 - **Core loop:** `init -> fmt -> validate -> plan -> apply` (and `destroy` for disposable).
 - **Key idea:** idempotent + dependency graph + state.
-- **Hands-on:** `labs/foundations` (`terraform init -backend=false && terraform plan && terraform test`).
+- **Hands-on:** `labs/00-local-basics` (`terraform init -backend=false && terraform plan && terraform test`).
 - **Lesson:** `days/day-01-foundations.md`.
 
 ## 2. CLI workflow & commands
@@ -55,12 +55,12 @@ Use these as quick reference notes. Each topic points to the day lesson and a ha
 - Import existing: `import` block (TF >=1.5) or `terraform import`. Then reconcile config until plan clean.
 - Rename/refactor safely: `moved` block (no destroy/recreate).
 - Replace bad resource: `terraform apply -replace=ADDR` (not taint).
-- **Lessons:** `days/day-18-state-operations.md`, `day-23-moved-blocks.md`, `day-24-import.md`, `day-47-drift-and-recovery.md`.
+- **Lessons:** `days/day-18-state-operations.md`, `day-23-moved-blocks.md`, `day-24-import.md`, `day-47-drift.md`.
 
 ## 11. Modules
 - Module = reusable folder of .tf. Inputs = variables, outputs = contract. Keep small/single-purpose.
 - Pin module versions. Use semantic versioning. Avoid over-abstraction across clouds.
-- **Lessons:** `days/day-20..22,54,55`. **Example:** `modules/vpc`.
+- **Lessons:** `days/day-20..22,54,55`. **Examples:** `modules/naming`, `modules/tags`.
 
 ## 12. Environments & workspaces
 - Prefer separate dirs + separate state per env for real isolation; workspaces ok for simple cases but NOT a security boundary.
@@ -89,7 +89,7 @@ Use these as quick reference notes. Each topic points to the day lesson and a ha
 ## 17. Production concerns
 - Cost: Infracost/budgets, right-size, destroy sandboxes. DR: backups, versioned state, runbooks.
 - Upgrades: pin, bump one thing, read changelog, plan in non-prod.
-- **Lessons:** `days/day-45-cost-engineering.md`, `day-48-disaster-recovery.md`, `day-50-terraform-cloud-and-hcp.md`.
+- **Lessons:** `days/day-45-cost-engineering.md`, `day-48-lifecycle.md`, `day-50-terraform-upgrades.md`.
 
 ## 18. Troubleshooting (real-time)
 - Read the full error. Check: identity/creds, region/account, state lock, provider version, drift, graph cycles.

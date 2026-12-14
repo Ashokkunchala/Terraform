@@ -84,10 +84,10 @@ Minimum day (30 min): Recall + one practical + validate + 3 interview Qs + log.
 ## 12-week suggested schedule (flexible, mastery-based)
 | Week | Focus | Days/Materials |
 |---|---|---|
-| 1 | Foundations + HCL | Days 1-7, labs/foundations, practicals 01-02 |
+| 1 | Foundations + HCL | Days 1-7, labs/00-local-basics, practicals 01-02 |
 | 2 | Types/expressions/loops/meta-args | Days 8-15, practicals 02-04 |
 | 3 | State | Days 16-19, state scenarios |
-| 4 | Modules + refactor/import | Days 20-24, modules/vpc |
+| 4 | Modules + refactor/import | Days 20-24, modules/naming, modules/tags |
 | 5 | AWS networking/IAM | Days 25-28, labs/01 |
 | 6 | AWS compute/LB/ASG | Days 29-31, projects |
 | 7 | AWS data/serverless/containers | Days 32-38 |
