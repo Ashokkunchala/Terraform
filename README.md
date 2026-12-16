@@ -32,6 +32,7 @@ A hands-on Terraform engineering repository for learning, building, testing, sec
 - [Multi-cloud learning path](./MULTI_CLOUD_LEARNING_PATH.md) — provider comparisons, a starter plan, state/security guidance, and capstone.
 - [Multi-cloud interview bank](./references/multi-cloud-interview-bank.md) — questions, troubleshooting scenarios, and a self-scoring rubric.
 - [Multi-cloud design exercises](./exercises/04-multi-cloud-design.md) — architecture design, identity failures, state incidents, and destructive-plan drills.
+- [State, refactor and plan-review labs (hands-on, cloud-free)](./exercises/05-state-refactor-and-plan-labs.md) — `moved` blocks, `count` to `for_each`, import, drift with `-refresh-only`, state surgery and plan-review gates.
 
 Recommended order: cloud-free Terraform basics → AWS labs/projects → Azure starter lab → GCP starter lab → state/CI/security → interview capstone.
 
